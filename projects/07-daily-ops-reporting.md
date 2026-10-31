@@ -1,5 +1,7 @@
 # Daily Operations & Finance Reporting
 
+*Part of the [Customer Data Warehouse & Connector Platform](10-data-warehouse-platform.md).*
+
 **Summary:** Reporting layer for a multi-site services business. It turns a replicated operational database into trusted daily, monthly and period metrics for operations and finance teams.
 
 **Stack:** BigQuery (partitioned and clustered tables, views, table functions, HyperLogLog++), dbt Core, Google Apps Script with Google Sheets, Looker (earlier front end), Terraform, Cloud Run jobs, Cloud Scheduler, Cloud Build CI.

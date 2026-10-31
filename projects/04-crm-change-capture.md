@@ -1,5 +1,7 @@
 # CRM Change-Capture Pipeline
 
+*Part of the [Customer Data Warehouse & Connector Platform](10-data-warehouse-platform.md).*
+
 **Summary:** One-way change-capture layer. It finds changed records in an operational relational database and publishes them as schema-enforced events, which a downstream consumer upserts into a CRM. It covers contact changes, completed visits and paid invoices. Nothing is written back to the source.
 
 **Stack:** TypeScript (strict) on Node 20, mysql2 with the Cloud SQL connector, Firestore, Pub/Sub (Protobuf/JSON schemas, ordering keys, dead-letter queues), Cloud Run jobs, Cloud Scheduler, Docker, the Node built-in test runner.

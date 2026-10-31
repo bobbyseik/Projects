@@ -1,5 +1,7 @@
 # Warehouse Replication Architecture
 
+*Part of the [Customer Data Warehouse & Connector Platform](10-data-warehouse-platform.md).*
+
 **Summary:** Architecture and decision work for replicating an operational system into a cloud data warehouse every hour, with privacy controls, to isolate analytics workloads from the transactional system. This is mainly a design and evaluation project, backed by infrastructure-as-code scaffolding.
 
 **Stack:** Terraform (Google provider), Bash, Compute Engine, a managed relational database, BigQuery, BigQuery Data Transfer Service, Cloud Monitoring.

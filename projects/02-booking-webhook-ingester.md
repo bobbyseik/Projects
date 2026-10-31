@@ -1,5 +1,7 @@
 # Booking Webhook Ingester
 
+*Part of the [Customer Data Warehouse & Connector Platform](10-data-warehouse-platform.md).*
+
 **Summary:** Serverless service that keeps a near-real-time warehouse copy of appointments from an online booking platform. It receives create, change and cancel notifications. For each one it fetches the full record from the platform's REST API and upserts it idempotently.
 
 **Stack:** Node.js, Google Cloud Functions Framework on Cloud Run, BigQuery, Firestore, Cloud Tasks, Secret Manager, axios, Jest and supertest, ESLint and Prettier, GitHub Actions CI.

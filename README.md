@@ -8,6 +8,7 @@ Names of organisations, vendors and systems, along with all identifiers and busi
 
 | # | Project | One-liner | Core stack |
 |---|---|---|---|
+| 10 | **[Customer Data Warehouse & Connector Platform](projects/10-data-warehouse-platform.md)** (umbrella) | Staged warehouse, connectors and identity hub tracing click to lead to revenue; projects 1, 2, 4, 6 and 7 sit within it | BigQuery, dbt, Cloud Run, Pub/Sub |
 | 1 | [Outreach & Operations Data Platform](projects/01-outreach-data-platform.md) | Nightly dbt platform that drives customer re-engagement, with a control holdout and cross-channel opt-out sync | dbt, BigQuery, Flask, Apps Script, Terraform |
 | 2 | [Booking Webhook Ingester](projects/02-booking-webhook-ingester.md) | Near-real-time, idempotent warehouse sync from a booking platform | Node.js, Cloud Run, Cloud Tasks, BigQuery |
 | 3 | [Competency-Based Shift Scheduler](projects/03-shift-scheduler.md) | Roster app with a hard-constraint gate and soft-preference scoring | Next.js, Prisma, PostgreSQL, Docker |
@@ -33,7 +34,7 @@ flowchart LR
     P4["4 - Change capture"]
     P5["5 - Portal automation"]
   end
-  subgraph Warehouse["Cloud data warehouse"]
+  subgraph Warehouse["10 - Data warehouse platform"]
     P7["7 - Ops and finance reporting"]
     P1["1 - Outreach platform"]
   end

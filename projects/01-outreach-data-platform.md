@@ -1,5 +1,7 @@
 # Outreach & Operations Data Platform
 
+*Part of the [Customer Data Warehouse & Connector Platform](10-data-warehouse-platform.md).*
+
 **Summary:** Multi-department analytics platform on a cloud data warehouse. Its first use case turns lapsed appointments into a daily, prioritised customer re-engagement list. It logs every contact attempt, keeps do-not-contact status in sync across channels and measures recovery impact against a control group.
 
 **Stack:** SQL, dbt Core (BigQuery adapter), Python (Flask, gunicorn), Google Apps Script, Docker, Terraform, Cloud Build CI/CD, Cloud Run services and jobs, Cloud Scheduler, Secret Manager, pytest.
