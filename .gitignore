@@ -1,0 +1,12 @@
+# Safety net: private material must never enter this public-safe repo
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+*.csv
+*.env
+.env*
+ORG_*
+*private*
+*ARCHIVE*
+source-notes/
